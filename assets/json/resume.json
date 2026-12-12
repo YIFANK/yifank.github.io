@@ -24,7 +24,7 @@
       "endDate": "",
       "summary": "Agentic systems for few-shot robot manipulation.",
       "highlights": [
-        "Encore: a coding agent turns three demonstrations into an executable policy program and repairs it from its own execution traces. Oral, NeurIPS 2026 Robot Learning Workshop.",
+        "Encore: a coding agent turns three demonstrations into an executable policy program and repairs it from its own execution traces. Best Paper Award and oral presentation at the 8th Robot Learning Workshop at NeurIPS 2026.",
         "Deployed coding agents on robots to perform bimanual tasks in the real world."
       ]
     },
@@ -129,6 +129,13 @@
   ],
   "awards": [
     {
+      "title": "Best Paper Award — ENCORE",
+      "date": "2026-12",
+      "awarder": "8th Robot Learning Workshop at NeurIPS 2026",
+      "url": "https://yifank.github.io/encore/",
+      "summary": ""
+    },
+    {
       "title": "MIT CSAIL Agentic AI Hackathon — Winner (Jane Street Award)",
       "date": "2026-02-01",
       "awarder": "",
@@ -195,8 +202,8 @@
   "certificates": [],
   "publications": [
     {
-      "name": "ENCORE: Few-Shot Agentic Discovery of Manipulation Strategies",
-      "publisher": "NeurIPS 2026 Robot Learning Workshop (Oral)",
+      "name": "ENCORE: Few-Shot Agentic Discovery of Manipulation Abstractions",
+      "publisher": "8th Robot Learning Workshop at NeurIPS 2026 (Best Paper Award, Oral)",
       "releaseDate": "2026-10-01",
       "url": "https://arxiv.org/abs/2609.37359",
       "summary": "A coding agent reads three demonstrations, writes an executable policy program, and repairs it from its own execution traces."
