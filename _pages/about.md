@@ -52,6 +52,7 @@ Outside the lab, I enjoy long-distance running, watching anime, rhythm games (Ar
 .hp-authors { font-size: .92rem; line-height: 1.5; color: var(--global-text-color-light); margin: 0 0 .3rem; }
 .hp-authors .me { color: var(--global-navy-color); font-weight: 600; }
 .home-sec .hp-venue { font-size: .95rem; color: var(--global-theme-color); margin: 0 0 .45rem; }
+.home-sec .hp-venue .hp-distinction { color: var(--global-theme-color); }
 .hp-links { font-size: .93rem; margin: 0; word-spacing: .25rem; }
 .home-sec .hp-venue em { font-style: italic; font-weight: 700; }
 .home-list { list-style: none; padding: 0; margin: 0; }
@@ -95,7 +96,8 @@ Outside the lab, I enjoy long-distance running, watching anime, rhythm games (Ar
     <div class="hp-body">
       <p class="hp-title"><a href="https://yifank.github.io/encore/">ENCORE: Few-Shot Agentic Discovery of Manipulation Abstractions</a></p>
       <p class="hp-authors"><span class="me">Yifan Kang</span>, Zihan Wang, Zhiwen Fan, Bangya Liu</p>
-      <p class="hp-venue"><em>8th Robot Learning Workshop at NeurIPS 2026</em> <strong>(Best Paper Award · Oral, 6/43)</strong> &nbsp;·&nbsp; <em>CoRL 2026 Workshop on Agentic Robotics</em></p>
+      <p class="hp-venue"><em>8th Robot Learning Workshop at NeurIPS 2026</em> <strong class="hp-distinction">(Best Paper Award · Oral, 6/43)</strong><br>
+      <em>CoRL 2026 Workshop on Agentic Robotics</em></p>
       <p class="hp-links">[<a href="https://arxiv.org/abs/2609.37359">Paper</a>] [<a href="https://yifank.github.io/encore/">Website</a>] [<a href="https://github.com/YIFANK/encore">Code</a>]</p>
     </div>
   </div>
