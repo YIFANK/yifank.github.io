@@ -58,9 +58,21 @@ Outside the lab, I enjoy long-distance running, watching anime, rhythm games (Ar
 .home-list { list-style: none; padding: 0; margin: 0; }
 .home-list li { font-size: .93rem; margin-bottom: .45rem; line-height: 1.45; }
 .home-list .when { color: var(--global-text-color-light); font-size: .87rem; }
+.home-news li { display: grid; grid-template-columns: 7rem 1fr; gap: 0 1rem; align-items: baseline; }
+@media (max-width: 640px) { .home-news li { grid-template-columns: 1fr; row-gap: .2rem; } }
 .home-views { margin: 1.65rem 0 0; color: var(--global-text-color-light); font-size: .85rem; }
 @media (max-width: 640px) { .hp { flex-direction: column; gap: .5rem; } .hp-thumb { max-width: 60%; } }
 </style>
+
+<div class="home-sec">
+<h2 id="news">News</h2>
+<ul class="home-list home-news">
+  <li>
+    <time class="when" datetime="2026-12-12">Dec 12, 2026</time>
+    <span>Our paper <a href="https://yifank.github.io/encore/">ENCORE</a> won the <strong>Best Paper Award</strong> at the <a href="https://www.robot-learning.ml/2026/">8th Robot Learning Workshop</a> at NeurIPS 2026!</span>
+  </li>
+</ul>
+</div>
 
 <div class="home-sec">
 <h2>Selected research <span class="more"><a href="{{ '/research/' | relative_url }}">all &rarr;</a></span></h2>
