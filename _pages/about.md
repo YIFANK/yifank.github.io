@@ -116,18 +116,6 @@ Outside the lab, I enjoy long-distance running, watching anime, rhythm games (Ar
 
   <div class="hp">
     <div class="hp-thumb">
-      <img src="{{ 'assets/img/research/diffusion-lm.jpg' | relative_url }}" alt="Interpretability pipeline for diffusion language models">
-    </div>
-    <div class="hp-body">
-      <p class="hp-title"><a href="{{ 'assets/pdf/diffusion-lm-colm2026-poster.pdf' | relative_url }}">Interpreting Diffusion Language Models Over Denoising Time</a></p>
-      <p class="hp-authors">Jingcheng Yang*, Shangtong Wu*, <span class="me">Yifan Kang</span>, Tianhu Xiong, Mingyuan Wu, Haozhen Zheng, Alex Schwing, Klara Nahrstedt &nbsp;<em>(*equal contribution)</em></p>
-      <p class="hp-venue"><em>CoLM 2026 Workshop on Non-Autoregressive Language Models</em></p>
-      <p class="hp-links">[<a href="{{ 'assets/pdf/diffusion-lm-colm2026-poster.pdf' | relative_url }}">Poster</a>]</p>
-    </div>
-  </div>
-
-  <div class="hp">
-    <div class="hp-thumb">
       <img src="{{ 'assets/img/research/doodle.jpg' | relative_url }}" alt="Doodle Agent">
     </div>
     <div class="hp-body">
