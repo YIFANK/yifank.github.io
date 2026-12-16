@@ -79,30 +79,6 @@ Outside the lab, I enjoy long-distance running, watching anime, rhythm games (Ar
 
   <div class="hp">
     <div class="hp-thumb">
-      <img src="{{ 'assets/img/research/keyflow-overview.jpg' | relative_url }}" alt="KeyFlow overview: an agent refines keypoints and a retrieval flow field through self-play, then generalizes to new scenes">
-    </div>
-    <div class="hp-body">
-      <p class="hp-title"><a href="https://yifank.github.io/keyflow/">KeyFlow: Agentic Policy Adaptation with Episodic Memory</a></p>
-      <p class="hp-authors"><span class="me">Yifan Kang</span>*, Ben Zandonati*, Tomás Lozano-Pérez, Leslie Pack Kaelbling &nbsp;<em>(*equal contribution; co-first authors)</em></p>
-      <p class="hp-venue"><em>CoRL 2026 Workshop Learn@Deploy</em></p>
-      <p class="hp-links">[<a href="https://openreview.net/pdf?id=q9pu4hBd2X">Paper</a>] [<a href="https://yifank.github.io/keyflow/">Website</a>]</p>
-    </div>
-  </div>
-
-  <div class="hp">
-    <div class="hp-thumb">
-      <img src="{{ 'assets/img/research/gpi-teaser.jpg' | relative_url }}" alt="Generalized Planning Interfaces: behavior specifications, agent feedback, and graph synthesis for robot execution">
-    </div>
-    <div class="hp-body">
-      <p class="hp-title"><a href="https://openreview.net/pdf?id=sU18hA2zbD">Generalized Planning Interfaces for Agentic Robotics</a></p>
-      <p class="hp-authors">Ben Zandonati, <span class="me">Yifan Kang</span>, Tomás Lozano-Pérez, Leslie Pack Kaelbling</p>
-      <p class="hp-venue"><em>CoRL 2026 Workshop on Agentic Robotics</em></p>
-      <p class="hp-links">[<a href="https://openreview.net/pdf?id=sU18hA2zbD">Paper</a>] [<a href="https://sprout-project-d81650.pages.dev/">Website</a>]</p>
-    </div>
-  </div>
-
-  <div class="hp">
-    <div class="hp-thumb">
       <img src="{{ 'assets/img/research/encore.jpg' | relative_url }}" alt="ENCORE teaser">
     </div>
     <div class="hp-body">
@@ -111,6 +87,18 @@ Outside the lab, I enjoy long-distance running, watching anime, rhythm games (Ar
       <p class="hp-venue"><em>8th Robot Learning Workshop at NeurIPS 2026</em> <strong class="hp-distinction">(Best Paper Award)</strong><br>
       <em>CoRL 2026 Workshop on Agentic Robotics</em></p>
       <p class="hp-links">[<a href="https://arxiv.org/abs/2609.37359">Paper</a>] [<a href="https://yifank.github.io/encore/">Website</a>] [<a href="https://github.com/YIFANK/encore">Code</a>]</p>
+    </div>
+  </div>
+
+  <div class="hp">
+    <div class="hp-thumb">
+      <img src="{{ 'assets/img/research/keyflow-overview.jpg' | relative_url }}" alt="KeyFlow overview: an agent refines keypoints and a retrieval flow field through self-play, then generalizes to new scenes">
+    </div>
+    <div class="hp-body">
+      <p class="hp-title"><a href="https://yifank.github.io/keyflow/">KeyFlow: Agentic Policy Adaptation with Episodic Memory</a></p>
+      <p class="hp-authors"><span class="me">Yifan Kang</span>*, Ben Zandonati*, Tomás Lozano-Pérez, Leslie Pack Kaelbling &nbsp;<em>(*equal contribution; co-first authors)</em></p>
+      <p class="hp-venue"><em>CoRL 2026 Workshop Learn@Deploy</em></p>
+      <p class="hp-links">[<a href="https://openreview.net/pdf?id=q9pu4hBd2X">Paper</a>] [<a href="https://yifank.github.io/keyflow/">Website</a>]</p>
     </div>
   </div>
 
@@ -124,6 +112,18 @@ Outside the lab, I enjoy long-distance running, watching anime, rhythm games (Ar
       <p class="hp-venue"><em>Open-source software, 2026</em></p>
       <p class="hp-authors">NDM Gym trains control policies with learned dynamics models. I contributed motion tracking for four Adroit hand tasks.</p>
       <p class="hp-links">[<a href="https://frank-zy-dou.github.io/ndm-gym/">Docs</a>] [<a href="https://github.com/Frank-ZY-Dou/ndm-gym">Code</a>] [<a href="https://huggingface.co/frankzydou/ndm-gym">Weights</a>]</p>
+    </div>
+  </div>
+
+  <div class="hp">
+    <div class="hp-thumb">
+      <img src="{{ 'assets/img/research/gpi-teaser.jpg' | relative_url }}" alt="Generalized Planning Interfaces: behavior specifications, agent feedback, and graph synthesis for robot execution">
+    </div>
+    <div class="hp-body">
+      <p class="hp-title"><a href="https://openreview.net/pdf?id=sU18hA2zbD">Generalized Planning Interfaces for Agentic Robotics</a></p>
+      <p class="hp-authors">Ben Zandonati, <span class="me">Yifan Kang</span>, Tomás Lozano-Pérez, Leslie Pack Kaelbling</p>
+      <p class="hp-venue"><em>CoRL 2026 Workshop on Agentic Robotics</em></p>
+      <p class="hp-links">[<a href="https://openreview.net/pdf?id=sU18hA2zbD">Paper</a>] [<a href="https://sprout-project-d81650.pages.dev/">Website</a>]</p>
     </div>
   </div>
 
