@@ -133,6 +133,11 @@ ninja.data = [{
           description: "An AI-powered course planner for MIT students. Winner of Jane Street&#39;s Award at the CSAIL Agentic AI Hackathon.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/fireroad/";
+            },},{id: "projects-ndm-gym",
+          title: 'NDM Gym',
+          description: "NDM Gym trains control policies with learned dynamics models. I contributed motion tracking for four Adroit hand tasks.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/ndm-gym/";
             },},{id: "projects-sparkie",
           title: 'Sparkie',
           description: "An AI teammate that joins your Zoom meetings and does the work in the background. Built at HackMIT.",
