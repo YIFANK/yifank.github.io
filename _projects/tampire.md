@@ -4,7 +4,7 @@ title: TAMPire
 description: A Multi-Agent Zero-Shot Robotics Planner from Pixels
 img: assets/img/tampire.png
 importance: 1
-category: work
+category: fun
 redirect: https://yifank.github.io/TAMPire/
 ---
 

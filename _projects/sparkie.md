@@ -4,7 +4,7 @@ title: Sparkie
 description: An AI teammate that joins your Zoom meetings and does the work in the background. Built at HackMIT.
 img: assets/img/sparkie.png
 importance: 1
-category: work
+category: fun
 redirect: https://hope7happiness.github.io/sparkie
 github: https://github.com/Hope7Happiness/sparkie
 ---

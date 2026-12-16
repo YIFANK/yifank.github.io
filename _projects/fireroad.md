@@ -4,7 +4,7 @@ title: Fireroad.ai
 description: An AI-powered course planner for MIT students. Winner of Jane Street's Award at the CSAIL Agentic AI Hackathon.
 img: assets/img/fireroad.jpg
 importance: 1
-category: work
+category: fun
 redirect: https://fireroad-ai-lime.vercel.app
 github: https://github.com/bowenyu066/Fireroad.ai
 ---
