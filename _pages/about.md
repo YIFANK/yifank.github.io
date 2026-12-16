@@ -114,6 +114,19 @@ Outside the lab, I enjoy long-distance running, watching anime, rhythm games (Ar
     </div>
   </div>
 
+  <div class="hp" id="ndm-gym">
+    <div class="hp-thumb">
+      <img src="{{ 'assets/img/ndm-gym.webp' | relative_url }}" alt="An Adroit robotic hand rotating a pen" loading="lazy">
+    </div>
+    <div class="hp-body">
+      <p class="hp-title"><a href="https://frank-zy-dou.github.io/ndm-gym/">NDM Gym: Neural Dynamics Modeling Gym</a></p>
+      <p class="hp-authors">NDM Gym Contributors</p>
+      <p class="hp-venue"><em>Open-source software, 2026</em></p>
+      <p class="hp-authors">NDM Gym trains control policies with learned dynamics models. I contributed motion tracking for four Adroit hand tasks.</p>
+      <p class="hp-links">[<a href="https://frank-zy-dou.github.io/ndm-gym/">Docs</a>] [<a href="https://github.com/Frank-ZY-Dou/ndm-gym">Code</a>] [<a href="https://huggingface.co/frankzydou/ndm-gym">Weights</a>]</p>
+    </div>
+  </div>
+
   <div class="hp">
     <div class="hp-thumb">
       <img src="{{ 'assets/img/research/doodle.jpg' | relative_url }}" alt="Doodle Agent">
